@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f7fb">
+<title>五 Why · 问题复盘</title>
+<style>
+:root{--ink:#20242d;--muted:#7d8492;--line:#e8eaf0;--paper:#fff;--bg:#f6f7fb;--blue:#5268e8;--soft:#eef0ff;--green:#19875b;--shadow:0 12px 35px rgba(36,46,86,.07)}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.app{max-width:900px;margin:0 auto;padding:25px 24px 60px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px}.brand{display:flex;gap:12px;align-items:center}.logo{height:42px;width:42px;border-radius:14px;background:linear-gradient(135deg,#7687ff,#5268e8);display:grid;place-items:center;color:white;font-size:20px;font-weight:700;box-shadow:0 6px 14px #5268e83d}.brand strong{display:block;font-size:17px;letter-spacing:.2px}.brand small{color:var(--muted)}.top-actions{display:flex;gap:8px}.button{border:0;border-radius:12px;padding:11px 15px;font:inherit;font-weight:600;cursor:pointer}.primary{background:var(--blue);color:white;box-shadow:0 6px 14px #5268e82b}.secondary{background:white;color:#51596a;border:1px solid var(--line)}.hero{margin-bottom:20px}.eyebrow{font-size:12px;color:var(--blue);font-weight:700;letter-spacing:1.2px;text-transform:uppercase}.hero h1{font-size:30px;line-height:1.2;margin:7px 0 8px;letter-spacing:-.7px}.hero p{margin:0;color:var(--muted)}.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:18px;align-items:start}.card{background:var(--paper);border:1px solid #eceef3;border-radius:20px;padding:22px;box-shadow:var(--shadow)}.section-title{font-size:15px;font-weight:700;margin:0 0 15px;display:flex;align-items:center;gap:9px}.section-title .dot{height:8px;width:8px;border-radius:99px;background:var(--blue)}.field{margin:0 0 15px}.field:last-child{margin-bottom:0}label{display:block;font-size:12px;font-weight:700;color:#646b79;margin-bottom:6px}.hint{font-weight:400;color:#9ba1ad;margin-left:4px}input,textarea{width:100%;border:1px solid var(--line);border-radius:11px;padding:11px 12px;background:#fdfdff;color:var(--ink);font:inherit;outline:none;transition:.15s}input:focus,textarea:focus{border-color:#9ba7fa;box-shadow:0 0 0 3px #5268e817}textarea{min-height:76px;resize:vertical}.short textarea{min-height:58px}.divider{height:1px;background:var(--line);margin:20px 0}.why-list{display:grid;gap:10px}.why-row{display:grid;grid-template-columns:45px 1fr;gap:10px;align-items:start}.why-no{height:36px;width:36px;border-radius:11px;background:var(--soft);color:var(--blue);display:grid;place-items:center;font-weight:750;font-size:12px;margin-top:2px}.why-row textarea{min-height:54px}.mini-card{background:var(--paper);border:1px solid #eceef3;border-radius:18px;padding:19px;box-shadow:var(--shadow);margin-bottom:14px}.mini-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:11px;font-weight:700}.count{font-size:11px;color:var(--muted);font-weight:500}.saved-list{display:grid;gap:8px}.saved-item{width:100%;border:1px solid var(--line);background:#fff;border-radius:12px;padding:11px;text-align:left;cursor:pointer;color:var(--ink)}.saved-item:hover{border-color:#b9c1ff}.saved-item strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px}.saved-item small{color:var(--muted);font-size:11px}.empty{font-size:13px;color:#969daa;padding:8px 0}.tip{background:#f3f5ff;border-radius:13px;padding:13px;color:#646d99;font-size:12px}.tip b{color:#4d5fcd}.side-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:13px}.side-actions button{font-size:13px;padding:10px 8px}.footer{color:#a0a5b0;font-size:11px;text-align:center;margin-top:18px}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#20242d;color:#fff;border-radius:99px;padding:10px 16px;font-size:13px;transition:.2s;box-shadow:var(--shadow)}.toast.show{opacity:1;transform:translate(-50%,0)}@media(max-width:700px){.app{padding:18px 15px 40px}.top{margin-bottom:23px}.top .primary{padding:10px 12px}.hero h1{font-size:26px}.layout{grid-template-columns:1fr}.card{padding:18px}.sidebar{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mini-card{margin:0}.tip{grid-column:1/-1}.why-row{grid-template-columns:39px 1fr}.why-no{width:32px;height:32px}.footer{margin-top:14px}}@media(max-width:420px){.sidebar{grid-template-columns:1fr}.tip{grid-column:auto}.brand small{font-size:11px}}
+</style>
+</head>
+<body>
+<main class="app">
+  <header class="top">
+    <div class="brand"><div class="logo">5</div><div><strong>五 Why</strong><small>把问题拆开，找到下一步</small></div></div>
+    <div class="top-actions"><button class="button secondary" id="newBtn">新建</button><button class="button primary" id="saveBtn">保存分析</button></div>
+  </header>
+  <section class="hero"><div class="eyebrow">Reflection workspace</div><h1>一次只解决一个问题。</h1><p>从事实开始，连续追问，最后落到清晰的行动。</p></section>
+  <div class="layout">
+    <section class="card">
+      <h2 class="section-title"><i class="dot"></i>问题背景</h2>
+      <div class="field"><label for="title">问题标题</label><input id="title" placeholder="例如：每周例会总是超时" maxlength="100"></div>
+      <div class="field"><label for="scene">发生了什么 <span class="hint">写事实，先不判断原因</span></label><textarea id="scene" placeholder="描述具体事件、时间和场景…"></textarea></div>
+      <div class="field short"><label for="impact">造成的影响</label><textarea id="impact" placeholder="影响了谁、什么工作或结果？"></textarea></div>
+      <div class="field short"><label for="goal">希望达到的状态</label><textarea id="goal" placeholder="问题解决后，什么会变得不同？"></textarea></div>
+      <div class="divider"></div>
+      <h2 class="section-title"><i class="dot"></i>连续追问 <span class="hint">每一层都追问上一层的原因</span></h2>
+      <div class="why-list" id="whyList"></div>
+      <div class="divider"></div>
+      <h2 class="section-title"><i class="dot"></i>根因与行动</h2>
+      <div class="field short"><label for="root">目前判断的根本原因</label><textarea id="root" placeholder="用一句话写出可验证、可处理的原因…"></textarea></div>
+      <div class="field short"><label for="evidence">支持这个判断的事实 / 证据</label><textarea id="evidence" placeholder="有什么记录、观察或数据？"></textarea></div>
+      <div class="field"><label for="action">下一步行动</label><textarea id="action" placeholder="具体要做什么？写成可以检查的事项…"></textarea></div>
+      <div class="field"><label for="owner">负责人与截止日期</label><input id="owner" placeholder="例如：林 / 6月12日"></div>
+      <div class="field short"><label for="review">验证方式 / 复盘日期</label><textarea id="review" placeholder="如何确认有效？什么时候回看？"></textarea></div>
+    </section>
+    <aside class="sidebar">
+      <section class="mini-card"><div class="mini-head"><span>我的分析</span><span class="count" id="count">0 条</span></div><div class="saved-list" id="savedList"></div><div class="side-actions"><button class="button secondary" id="exportBtn">导出备份</button><button class="button secondary" id="importBtn">导入备份</button><input type="file" id="fileInput" accept="application/json,.json" hidden></div></section>
+      <div class="tip"><b>小提示</b><br>五次是参考，不是规定。找到有证据支持、能采取行动的原因时，就可以停下来。</div>
+    </aside>
+  </div>
+  <div class="footer">分析内容仅保存在此浏览器中 · 建议定期导出备份</div>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const fields=['title','scene','impact','goal','root','evidence','action','owner','review'];
+const whyList=document.getElementById('whyList');
+for(let i=1;i<=5;i++){const row=document.createElement('div');row.className='why-row';row.innerHTML=`<div class="why-no">WHY ${i}</div><textarea id="why${i}" aria-label="Why ${i}" placeholder="为什么会这样？"></textarea>`;whyList.appendChild(row)}
+const storageKey='five-why-analyses-v1';let currentId=null;
+const readAll=()=>{try{return JSON.parse(localStorage.getItem(storageKey)||'[]')}catch{return []}};
+const writeAll=x=>localStorage.setItem(storageKey,JSON.stringify(x));
+function value(id){return document.getElementById(id).value.trim()}
+function getForm(){let d={};[...fields,...Array.from({length:5},(_,i)=>`why${i+1}`)].forEach(k=>d[k]=value(k));return d}
+function setForm(d={}){[...fields,...Array.from({length:5},(_,i)=>`why${i+1}`)].forEach(k=>document.getElementById(k).value=d[k]||'');currentId=d.id||null}
+function dateText(t){return new Intl.DateTimeFormat('zh-CN',{month:'numeric',day:'numeric'}).format(new Date(t))}
+function render(){const all=readAll();document.getElementById('count').textContent=`${all.length} 条`;const box=document.getElementById('savedList');box.innerHTML='';if(!all.length){box.innerHTML='<div class="empty">还没有保存的分析</div>';return}all.sort((a,b)=>b.updated-a.updated).slice(0,8).forEach(item=>{const b=document.createElement('button');b.className='saved-item';const s=document.createElement('strong');s.textContent=item.title||'未命名分析';const sm=document.createElement('small');sm.textContent=dateText(item.updated);b.append(s,sm);b.onclick=()=>{setForm(item);document.querySelector('.card').scrollIntoView({behavior:'smooth'});toast('已打开这条分析')};box.appendChild(b)})}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)}
+document.getElementById('saveBtn').onclick=()=>{const d=getForm();if(!d.title){document.getElementById('title').focus();toast('先写一个问题标题');return}let all=readAll();let old=all.find(x=>x.id===currentId);if(!old){d.id=crypto.randomUUID?crypto.randomUUID():String(Date.now());d.created=Date.now();all.push(d);currentId=d.id}else Object.assign(old,d);const target=all.find(x=>x.id===currentId);target.updated=Date.now();writeAll(all);render();toast('已保存在此浏览器')};
+document.getElementById('newBtn').onclick=()=>{setForm();document.getElementById('title').focus()};
+document.getElementById('exportBtn').onclick=()=>{const blob=new Blob([JSON.stringify(readAll(),null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='五Why分析备份.json';a.click();URL.revokeObjectURL(a.href);toast('备份文件已导出')};
+document.getElementById('importBtn').onclick=()=>document.getElementById('fileInput').click();
+document.getElementById('fileInput').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const x=JSON.parse(await f.text());if(!Array.isArray(x))throw Error();const all=readAll();const map=new Map(all.map(v=>[v.id,v]));x.forEach(v=>{if(v&&v.id)map.set(v.id,v)});writeAll([...map.values()]);render();toast('备份已导入')}catch{toast('文件格式不正确')}e.target.value=''};
+render();
+</script>
+</body>
+</html>
+
